@@ -13,7 +13,7 @@ export default function HomePage() {
     <>
       <section className="relative w-screen">
         <div className="hidden lg:block z-50 font-semibold text-8xl rotate-90 absolute top-[38vh] -right-[20vh] text-black/10 dark:text-white/10">
-            flow<span className="text-green-600/20 dark:text-rose-600/20">finesse</span>
+            Settle<span className="text-green-600/20 dark:text-rose-600/20">Wise</span>
       </div>
         <MaxWidthWrapper className="h-[calc(100vh-64px)] w-full flex items-center justify-center">
           <section className="h-full lg:w-3/5 w-full flex flex-col items-center justify-center md:mt-24 xl:mt-0 mt-42">
@@ -26,8 +26,7 @@ export default function HomePage() {
             </h1>
             <p className="mt-8 w-full lg:text-lg text-md lg:pr-10 max-w-prose text-center lg:text-left text-balance md:text-wrap text-muted-foreground">
               Manage shared expenses with ease. Split bills, track spending, and{" "}
-              <span className="font-semibold text-foreground">settle up seamlessly</span> with friends and family. Flow
-              Finesse helps you effortlessly manage and settle shared expenses with ease.
+              <span className="font-semibold text-foreground">settle up seamlessly</span> with friends and family.Settle Wise helps you effortlessly manage and settle shared expenses with ease.
             </p>
             <ul className="mt-8 space-y-2 font-medium w-full flex items-center justify-center lg:justify-start">
               <div className="space-y-2">

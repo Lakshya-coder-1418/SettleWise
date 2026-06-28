@@ -2,7 +2,7 @@
 
 **SettleWise** is a modern full-stack expense management platform that simplifies group payments through intelligent settlement optimization. Built with **Next.js**, **Supabase**, and **PostgreSQL**, it enables users to manage shared expenses, collaborate in groups, and generate optimized settlement plans that reduce unnecessary transactions.
 
-![1782633664122](image/README/1782633664122.png)
+![1782655115780](image/README/1782655115780.png)
 
 ---
 
@@ -18,10 +18,9 @@
 
 ---
 
-![1782633817491](image/README/1782633817491.png)
+![1782655217344](image/README/1782655217344.png)
 
 ---
-
 
 ## 🧠 How the Settlement Optimization Engine Works
 

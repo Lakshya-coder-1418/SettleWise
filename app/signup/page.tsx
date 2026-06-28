@@ -73,7 +73,7 @@ export default function SignUpPage() {
       <Card className="max-w-md mx-auto">
         <CardHeader>
           <CardTitle>Create Account</CardTitle>
-          <CardDescription>Sign up to start splitting expenses with Flow Finesse</CardDescription>
+          <CardDescription>Sign up to start splitting expenses with Settle Wise</CardDescription>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">

@@ -3,7 +3,7 @@ import { createServerClient } from "@/lib/supabase"
 
 const SENDGRID_API_KEY = process.env.SENDGRID_API_KEY
 const SENDGRID_FROM_EMAIL = process.env.SENDGRID_FROM_EMAIL
-const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://flowfinesse.vercel.app"
+const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://settle-wise-omega.vercel.app"
 
 export async function GET(request: NextRequest) {
   const token = request.nextUrl.searchParams.get("token")
@@ -137,7 +137,7 @@ export async function POST(request: NextRequest) {
           personalizations: [
             {
               to: [{ email: email }],
-              subject: `You're invited to join "${group.name}" on Flow Finesse`,
+              subject: `You're invited to join "${group.name}" on Settle Wise`,
             },
           ],
           from: { email: SENDGRID_FROM_EMAIL },
@@ -146,11 +146,11 @@ export async function POST(request: NextRequest) {
               type: "text/html",
               value: `
                 <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
-                  <h2 style="color: #22c55e;">You're invited to Flow Finesse!</h2>
+                  <h2 style="color: #22c55e;">You're invited to Settle Wise!</h2>
                   <p>Hi there!</p>
-                  <p><strong>${inviterName}</strong> has invited you to join the expense group "<strong>${group.name}</strong>" on Flow Finesse.</p>
+                  <p><strong>${inviterName}</strong> has invited you to join the expense group "<strong>${group.name}</strong>" on Settle Wise.</p>
                   ${group.description ? `<p><em>${group.description}</em></p>` : ""}
-                  <p>Flow Finesse makes it easy to split expenses and track shared costs with friends and family.</p>
+                  <p>Settle Wise makes it easy to split expenses and track shared costs with friends and family.</p>
                   <div style="text-align: center; margin: 30px 0;">
                     <a href="${inviteUrl}" style="background-color: #22c55e; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; display: inline-block;">Accept Invitation</a>
                   </div>

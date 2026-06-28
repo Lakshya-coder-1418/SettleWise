@@ -1,11 +1,11 @@
 {
-  "name": "FlowFinesse",
-  "short_name": "FlowFinesse",
+  "name": "SettleWise",
+  "short_name": "SettleWise",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#317EFB",
-  "description": "Split your expenses with FlowFinesse, the ultimate expense splitting app for friends and family.",
+  "description": "Split your expenses with SettleWise, the ultimate expense splitting app for friends and family.",
   "icons": [
     {
       "src": "/icons/icon-192x192.png",

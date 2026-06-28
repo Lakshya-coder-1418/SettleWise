@@ -39,7 +39,7 @@ const Footer = () => {
       <MaxWidthWrapper className="h-full flex flex-col justify-center items-center">
         {/* Brand Name */}
         <section className="lg:text-7xl md:text-6xl text-5xl text-primary lg:mt-0 mt-36 font-bold">
-          FLOW FINESSE
+          SettleWise
         </section>
 
         {/* Description */}

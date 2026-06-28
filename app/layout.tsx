@@ -9,7 +9,7 @@ import { Toaster } from "@/components/ui/toaster"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "Flow Finesse - Split Expenses Made Simple",
+  title: "Settle Wise - Split Expenses Made Simple",
   description:
     "Manage shared expenses with ease. Split bills, track spending, and settle up seamlessly with friends and family.",
   generator: "v0.dev",

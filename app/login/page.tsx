@@ -68,7 +68,7 @@ export default function LoginPage() {
       <Card className="max-w-md mx-auto">
         <CardHeader>
           <CardTitle>Welcome Back</CardTitle>
-          <CardDescription>Sign in to your Flow Finesse account</CardDescription>
+          <CardDescription>Sign in to your Settle Wise account</CardDescription>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
